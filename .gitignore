@@ -20,10 +20,13 @@ android/.gradle/
 android/app/build/
 local.properties
 
-# Local release artifacts
-release/
-*.apk
+# Build artifacts (except published releases)
+build/app/outputs/**/*.apk
+build/app/outputs/**/*.aab
 *.aab
+# Allow release directory
+!release/
+!release/reader-android-v0.1.0.apk
 
 # Signing secrets
 **/key.properties

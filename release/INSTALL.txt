@@ -1,0 +1,46 @@
+reader Android v0.1.0 - Installation
+
+QUICK START
+
+1. Download reader-android-v0.1.0.apk to your Android device
+2. Open the APK file using your file manager
+3. If Android asks for permission to install from unknown sources, grant it
+4. Proceed with the installation
+5. Launch reader from your app drawer
+
+REQUIREMENTS
+
+- Android 8.0 or higher
+- About 50 MB free storage space
+
+PERMISSIONS
+
+reader requests no special permissions and uses Android's Storage Access Framework.
+When you open or create a file, you explicitly choose it through Android's system picker.
+
+WHAT'S INCLUDED
+
+- Open existing text files (any UTF-8 encoded file)
+- Create and save new text files
+- Edit and save documents in place
+- Save documents as new files
+- Reopen recently accessed documents
+- Search within files
+- Local recovery drafts
+- Support for Markdown, JSON, code, and other text formats
+
+PRIVACY
+
+reader is local-only with no network access:
+- No ads
+- No analytics
+- No account or login
+- No cloud synchronization
+- No network permission
+
+SAFETY
+
+SHA-256 of reader-android-v0.1.0.apk:
+f15d5377048d534c5be08cf080921bd1d88917cd05914d75262a168a2f745203
+
+For more information, visit: https://github.com/ppeck1/reader-app

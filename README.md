@@ -6,6 +6,10 @@ A small, local-only Android text editor for ordinary text files.
 
 The Android v0.1 release is intentionally narrow. It opens user-selected files through Android's system document picker, edits them locally, and writes changes back to the selected document.
 
+## Installation
+
+Download the latest APK from the [Releases](https://github.com/ppeck1/reader-app/releases) page and install it on your Android device (Android 8.0+). Android may ask for permission to install apps from the file manager or transfer tool used to open the APK. See `release/INSTALL.txt` for detailed installation instructions.
+
 ## Screenshots
 
 <p align="center">
@@ -80,7 +84,9 @@ The current release does not include:
 
 The current working target is Android v0.1.
 
-The project produces a sideloadable release APK. Android may ask for permission to install an app from the file manager or transfer tool used to open the APK.
+**Download**: The latest release APK is available in the [Releases](https://github.com/ppeck1/reader-app/releases) section.
+
+**Local build**: The project produces a sideloadable release APK located at `release/reader-android-v0.1.0.apk`. Android may ask for permission to install an app from the file manager or transfer tool used to open the APK. See `release/INSTALL.txt` for installation instructions.
 
 ## Build from source
 
@@ -152,7 +158,8 @@ scripts/
   build_android_release.ps1
 test/                    Flutter tests
 integration_test/        Smoke test scaffold
-asset/                   README screenshots
+assets/                  README screenshots
+release/                 Release APK and installation guide
 ```
 
 ## Status
