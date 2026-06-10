@@ -1,0 +1,4 @@
+<resources>
+<style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar"><item name="android:windowSplashScreenBackground">#20242D</item></style>
+<style name="NormalTheme" parent="@android:style/Theme.Material.Light.NoActionBar" />
+</resources>
