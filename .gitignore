@@ -32,3 +32,7 @@ release/
 
 # Local archive material
 outdated files/
+
+# Memory dumps and profiling artifacts
+*.hprof
+*.jps
